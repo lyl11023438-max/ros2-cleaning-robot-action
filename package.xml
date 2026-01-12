@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>clean_robot</name>
+  <version>0.0.0</version>
+  <description>Clean Robot (Action-like Server)</description>
+
+  <maintainer email="14939371+linye-spark@user.noreply.gitee.com">lo</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>geometry_msgs</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
+

@@ -1,0 +1,18 @@
+# Goal
+string target_area
+string clean_mode
+float32 coverage_requirement
+float32 timeout
+
+---
+# Result
+bool success
+float32 final_coverage
+string message
+
+---
+# Feedback
+float32 progress
+string current_state
+geometry_msgs/PoseStamped current_pose
+bool need_intervention
